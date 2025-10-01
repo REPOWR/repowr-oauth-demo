@@ -1,0 +1,38 @@
+{
+  "name": "auth0-express-webapp-sample",
+  "version": "1.0.0",
+  "description": "Auth0 Express Webapp Sample with TypeScript",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "@ngrok/ngrok": "^1.5.2",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "debug": "~3.2.7",
+    "dotenv": "^6.1.0",
+    "ejs": "^3.1.8",
+    "express": "~5.1.0",
+    "express-async-handler": "^1.2.0",
+    "http-errors": "~1.8.1",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "~1.10.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/debug": "^4.1.12",
+    "@types/dotenv": "^6.1.1",
+    "@types/express": "~5.0.3",
+    "@types/http-errors": "^2.0.4",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/morgan": "^1.9.9",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.2"
+  }
+}
